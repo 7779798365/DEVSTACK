@@ -1,6 +1,11 @@
-import React from 'react';
+import React, { ReactNode } from 'react';
 
-const SocialIcon = ({ href, children }) => {
+interface SocialIconProps {
+  href: string;
+  children: ReactNode;
+}
+
+const SocialIcon = ({ href, children }: SocialIconProps) => {
   return (
     <a
       href={href}

@@ -33,17 +33,7 @@ const ParticleBackground = () => {
     () => ({
       background: {
         color: {
-          value: {
-            // Updated to a gradient for neon blue/purple accents
-            // Note: tsParticles v3 uses a specific syntax for gradients
-            // This is a simplified representation for the prompt.
-            // A more complex gradient would involve specific tsParticles gradient options.
-            // For now, we'll simulate it with a base color.
-            // For a true gradient, the `options` would need to be structured differently.
-            // For simplicity and to match the prompt's intent for "subtle gradients",
-            // I'll adjust the base color and ensure particles themselves use a relevant color.
-            value: "#0a0a0a" // Dark base for background
-          },
+          value: "#0a0a0a" // Dark base for background
         },
       },
       particles: {
